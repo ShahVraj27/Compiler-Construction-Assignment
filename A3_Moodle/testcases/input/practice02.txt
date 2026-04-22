@@ -1,0 +1,9 @@
+label = "T-minus:";
+print label;
+n = 3;
+while (n > 0) {
+    print n;
+    n = n - 1;
+}
+msg = "Liftoff" + "!";
+print msg;
